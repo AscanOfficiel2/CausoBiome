@@ -235,25 +235,16 @@ CausoBiome is an extension of the upstream **genome-resolved-urban-microbiome-bi
 
 MIT License — free to use, adapt, and cite with attribution.
 
-This Framework, otherwise referred to CausoBiome is currently part of a manuscript under peer review.
 This repository is shared under the MIT License to promote transparency and reproducibility.
-
-We kindly request that you do not republish or repackage this methodology before journal publication.
-
 
 
 ## Citation
 
 If you use **CausoBiome**, please cite the following manuscript:
 
-> **Ascandari, A., Aminu, S., Benhida, R., & Daoud, R.** (2025).  
-> *Dual ecological strategies characterize the functional balance of the colorectal cancer microbiome*.  
+> **Ascandari, A., Aminu, S., Benhida, R., & Daoud, R.** (2026).  
+> *Cross-cohort resistome and virulome gradients structure the colorectal cancer microbiome. npj Biofilms and Microbiomes. 2026 Jan 12;12(1):40*.  
 
-
-## Submitted Articles Related to the Framework
-
-> **Ascandari, A., Aminu, S., Benhida, R., & Daoud, R.** (2025).  
-> *Dual ecological strategies characterize the functional balance of the colorectal cancer microbiome* (under review; npj Biofilms and Microbiomes).
 
 
 ## Contact
